@@ -135,7 +135,7 @@ $(document).ready(function () {
     { text: "Flexible Sweatpants", img: "assets/sweatpants.png" },
     { text: "Flat Lifting Shoes", img: "assets/shoes.png" },
     { text: "Wrist Wraps", img: "assets/belt.png" },
-    { text: "Light Training Layers", img: "assets/hoodie.png" },
+    { text: "Light Training Layers", img: "assets/tanktop.png" },
   ];
 
   const bringSuggestions = [
