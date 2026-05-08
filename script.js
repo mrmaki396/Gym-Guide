@@ -143,7 +143,6 @@ $(document).ready(function () {
     { text: "Gym Towel", img: "assets/towel.png" },
     { text: "Lifting Belt", img: "assets/belt.png" },
     { text: "Headphones", img: "assets/headphones.png" },
-    { text: "Workout Log", img: "assets/getting-started.webp" },
     { text: "Extra Shirt", img: "assets/dri-fit.png" },
   ];
 
