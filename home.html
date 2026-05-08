@@ -1,0 +1,579 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Gym Guide</title>
+  </head>
+  <body>
+    <!-- Decorative background glow shapes -->
+    <div class="page-glow glow-one"></div>
+    <div class="page-glow glow-two"></div>
+
+    <!-- Fixed glass navigation bar -->
+    <header class="site-header" id="top">
+      <a class="brand" href="#hero" aria-label="Gym Guide home">
+        <span class="brand-mark"><i class="fa-solid fa-dumbbell"></i></span>
+        <span>Gym Guide</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li>
+            <a href="#hero" class="nav-link active"
+              ><i class="fa-solid fa-house"> </i><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a href="#gym-rules" class="nav-link"
+              ><i class="fa-solid fa-handshake"> </i><span>Etiquette</span></a
+            >
+          </li>
+          <li>
+            <a href="#gym-notes" class="nav-link"
+              ><i class="fa-solid fa-book-open"> </i><span>Notes</span></a
+            >
+          </li>
+          <li>
+            <a href="#essentials" class="nav-link"
+              ><i class="fa-solid fa-bag-shopping"> </i
+              ><span>Essentials</span></a
+            >
+          </li>
+          <li>
+            <a href="#equipment" class="nav-link"
+              ><i class="fa-solid fa-dumbbell"> </i><span>Equipment</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+        <span>Dark</span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero section with full-screen gym background -->
+      <section id="hero" class="hero-section section-shell reveal-section">
+        <div class="hero-content">
+          <p class="eyebrow">Beginner Training Handbook</p>
+          <h1 class="hero-title">
+            Step Into the Gym With Confidence, Structure, and Better Form
+          </h1>
+          <p class="hero-subtext">
+            A practical starter guide for gym etiquette, training basics, smart
+            gear choices, and safe equipment use.
+          </p>
+          <div class="hero-actions">
+            <a href="#equipment" class="cta-button primary"
+              ><i class="fa-solid fa-dumbbell"></i> Explore Equipment</a
+            >
+            <a href="#gym-notes" class="cta-button secondary"
+              ><i class="fa-solid fa-list-check"></i> Start Learning</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Beginner workout snapshot">
+          <div class="hero-stat">
+            <strong>3-4x</strong>
+            <span>weekly beginner sessions</span>
+          </div>
+          <div class="hero-stat">
+            <strong>45-60</strong>
+            <span>minutes per workout</span>
+          </div>
+          <div class="hero-stat">
+            <strong>Form</strong>
+            <span>before heavy weight</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gym etiquette cards for beginner-friendly rules -->
+      <section class="gym-rules section-shell reveal-section" id="gym-rules">
+        <p class="section-kicker">Respect the room</p>
+        <h2 class="section-title">Essential Gym Etiquette</h2>
+        <p class="section-subtext">
+          Good etiquette keeps the gym safer, cleaner, and easier to share.
+          These habits also make you look confident even when you are new.
+        </p>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <span class="card-icon"
+              ><i class="fa-solid fa-weight-hanging"></i
+            ></span>
+            <h3 class="block-title">Rerack Properly</h3>
+            <ul class="block-list">
+              <li>
+                Return plates, dumbbells, collars, and bars to the correct rack
+                after each exercise.
+              </li>
+              <li>
+                Unload machines when you are finished so the next person starts
+                from a clean setup.
+              </li>
+              <li>
+                Do not hide dumbbells beside benches or leave plates on the
+                floor.
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="card-icon"><i class="fa-solid fa-repeat"></i></span>
+            <h3 class="block-title">Share Machines</h3>
+            <ul class="block-list">
+              <li>
+                Let someone work in during long rest periods if the weight setup
+                is easy to change.
+              </li>
+              <li>Keep rest times reasonable when the gym is busy.</li>
+              <li>Ask politely before using equipment that looks occupied.</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="card-icon"
+              ><i class="fa-solid fa-arrows-left-right"></i
+            ></span>
+            <h3 class="block-title">Respect Personal Space</h3>
+            <ul class="block-list">
+              <li>
+                Give lifters room while they are pressing, squatting, pulling,
+                or carrying weights.
+              </li>
+              <li>
+                Avoid walking directly in front of someone during a heavy set.
+              </li>
+              <li>
+                Wait until the set ends before asking questions or offering
+                advice.
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="card-icon"
+              ><i class="fa-solid fa-spray-can-sparkles"></i
+            ></span>
+            <h3 class="block-title">Keep It Clean</h3>
+            <ul class="block-list">
+              <li>Wipe benches, pads, handles, and mats after use.</li>
+              <li>Bring a towel and wear clean training clothes.</li>
+              <li>
+                Use deodorant, but avoid overpowering sprays in shared spaces.
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="card-icon"
+              ><i class="fa-solid fa-shield-heart"></i
+            ></span>
+            <h3 class="block-title">Spot Safely</h3>
+            <ul class="block-list">
+              <li>
+                Ask the lifter how they want to be spotted before touching the
+                bar.
+              </li>
+              <li>
+                Stay alert through the whole set and help only when needed.
+              </li>
+              <li>
+                For heavy bench press, keep hands near the bar without pulling
+                early.
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <span class="card-icon"
+              ><i class="fa-solid fa-mobile-screen"></i
+            ></span>
+            <h3 class="block-title">Use Your Phone Well</h3>
+            <ul class="block-list">
+              <li>
+                Log workouts quickly, then clear the station if you are done.
+              </li>
+              <li>Keep calls short and away from training areas.</li>
+              <li>
+                Never film people in the background on purpose without
+                permission.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Training notes accordion and gym lingo glossary -->
+      <section id="gym-notes" class="gym-notes section-shell reveal-section">
+        <p class="section-kicker">Train smarter</p>
+        <h2 class="section-title">Beginner Training Notes</h2>
+        <p class="section-subtext">
+          Click a note to open it. These basics help beginners build strength
+          without guessing every workout.
+        </p>
+
+        <div class="content-wrapper">
+          <div class="notes-dropdown-container">
+            <article class="dropdown-item active">
+              <button class="dropdown-header" type="button">
+                <span><strong>01</strong> Progressive Overload</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <p>
+                  Progressive overload means slowly increasing the challenge
+                  over time. Add a little weight, one more rep, better range of
+                  motion, or cleaner control when your current work feels solid.
+                </p>
+              </div>
+            </article>
+
+            <article class="dropdown-item">
+              <button class="dropdown-header" type="button">
+                <span><strong>02</strong> Sleep and Recovery</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <p>
+                  Muscles grow when you recover, not while you lift. Aim for
+                  consistent sleep, rest days, enough food, and lighter sessions
+                  when soreness or fatigue affects your form.
+                </p>
+              </div>
+            </article>
+
+            <article class="dropdown-item">
+              <button class="dropdown-header" type="button">
+                <span><strong>03</strong> Beginner Workout Splits</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <ul class="block-list">
+                  <li>
+                    Full body: 3 days per week, great for learning the basics.
+                  </li>
+                  <li>
+                    Upper/lower: 4 days per week, balanced and easy to track.
+                  </li>
+                  <li>
+                    Push/pull/legs: useful later when you can recover from more
+                    volume.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="dropdown-item">
+              <button class="dropdown-header" type="button">
+                <span><strong>04</strong> Strength vs Hypertrophy</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <p>
+                  Strength training usually uses heavier loads, fewer reps, and
+                  longer rest. Hypertrophy training usually uses moderate loads,
+                  more controlled reps, and enough volume to build muscle size.
+                </p>
+              </div>
+            </article>
+
+            <article class="dropdown-item">
+              <button class="dropdown-header" type="button">
+                <span><strong>05</strong> Breathing and Bracing</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <p>
+                  Breathe in before the hard part, brace your core like you are
+                  preparing for pressure, then exhale as you finish the rep. Do
+                  not relax your torso during heavy lifts.
+                </p>
+              </div>
+            </article>
+
+            <article class="dropdown-item">
+              <button class="dropdown-header" type="button">
+                <span><strong>06</strong> Mistakes to Avoid</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <ul class="block-list">
+                  <li>Going too heavy before learning the movement.</li>
+                  <li>
+                    Changing programs every week instead of tracking progress.
+                  </li>
+                  <li>Skipping warmups, sleep, water, and protein.</li>
+                  <li>
+                    Copying advanced lifters without understanding the reason.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <aside class="gym-aside">
+            <h3 class="block-title">Gym Lingo 101</h3>
+            <div class="lingo-list" id="lingo-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Essentials section with rotating cards and popup modals -->
+      <section
+        class="gym-essentials section-shell reveal-section"
+        id="essentials">
+        <p class="section-kicker">Pack with purpose</p>
+        <h2 class="section-title">Gym Essentials</h2>
+        <p class="section-subtext">
+          Simple gear choices can make your workouts more comfortable, safer,
+          and easier to repeat.
+        </p>
+
+        <div class="content-wrapper essentials-grid">
+          <article class="info-card essential-box">
+            <h3 class="block-title">What to Wear</h3>
+            <div id="wear-card" class="rotating-card">
+              <img
+                src="assets/dri-fit.png"
+                alt="Gym wear"
+                id="wear-img"
+                class="card-photo" />
+              <p id="wear-text" class="card-caption">Dri-fit Shirt</p>
+            </div>
+            <button
+              class="text-button"
+              type="button"
+              onclick="openModal('wear-modal')">
+              View wear guide
+            </button>
+          </article>
+
+          <article class="info-card essential-box">
+            <h3 class="block-title">Gym Bag Checklist</h3>
+            <div id="bring-card" class="rotating-card">
+              <img
+                src="assets/bottle.png"
+                alt="Gym gear"
+                id="bring-img"
+                class="card-photo" />
+              <p id="bring-text" class="card-caption">Water Bottle</p>
+            </div>
+            <button
+              class="text-button"
+              type="button"
+              onclick="openModal('bring-modal')">
+              View bag checklist
+            </button>
+          </article>
+        </div>
+
+        <div class="quick-guide-grid">
+          <article class="mini-card">
+            <h3>Before Training</h3>
+            <p>
+              Eat a light meal with carbs and protein 1 to 3 hours before
+              lifting. Warm up gradually before heavy sets.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>After Training</h3>
+            <p>
+              Rehydrate, eat protein, include carbs if you trained hard, and
+              write down your sets while they are fresh.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>Supplements</h3>
+            <p>
+              Protein powder and creatine can help, but they are optional. Food,
+              sleep, and consistency matter first.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>Shoes</h3>
+            <p>
+              Use flat, stable shoes for lifting. Use cushioned running shoes
+              for treadmill work and longer cardio sessions.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>Hydration</h3>
+            <p>
+              Bring water every session. Drink more when training in heat,
+              sweating heavily, or doing conditioning.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>Wearables</h3>
+            <p>
+              Useful options include a fitness watch, lifting straps, wrist
+              wraps, knee sleeves, and breathable layers.
+            </p>
+          </article>
+        </div>
+
+        <!-- Wear suggestions popup -->
+        <div
+          id="wear-modal"
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="What to wear">
+          <div class="modal-content">
+            <button
+              class="close-btn"
+              type="button"
+              onclick="closeModal('wear-modal')"
+              aria-label="Close modal">
+              &times;
+            </button>
+            <h2 class="block-title">What to Wear</h2>
+            <p class="modal-intro">
+              Choose clothes that let you move freely, stay cool, and train
+              safely.
+            </p>
+            <div class="modal-grid" id="wear-grid"></div>
+          </div>
+        </div>
+
+        <!-- Gym bag checklist popup -->
+        <div
+          id="bring-modal"
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-label="What to bring">
+          <div class="modal-content">
+            <button
+              class="close-btn"
+              type="button"
+              onclick="closeModal('bring-modal')"
+              aria-label="Close modal">
+              &times;
+            </button>
+            <h2 class="block-title">Gym Bag Checklist</h2>
+            <p class="modal-intro">
+              Pack these basics so you can focus on training instead of hunting
+              for gear.
+            </p>
+            <div class="modal-grid" id="bring-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive equipment carousel and detail panel -->
+      <section
+        class="equipment-section section-shell reveal-section"
+        id="equipment">
+        <p class="section-kicker">Know the tools</p>
+        <h2 class="section-title">Equipment Guide</h2>
+        <div class="section-heading-row">
+          <p class="section-subtext">
+            Pick a card to see beginner exercises, muscle groups, posture cues,
+            mistakes, and safety reminders.
+          </p>
+          <div
+            class="equipment-controls"
+            aria-label="Equipment carousel controls">
+            <button
+              id="equipment-prev"
+              class="icon-button"
+              type="button"
+              aria-label="Previous equipment">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button
+              id="equipment-next"
+              class="icon-button"
+              type="button"
+              aria-label="Next equipment">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="equipment-layout">
+          <div class="equipment-viewport">
+            <div
+              class="equipment-gallery"
+              id="equipment-gallery"
+              aria-label="Equipment choices"></div>
+          </div>
+
+          <article class="equipment-detail-box" id="equipment-detail">
+            <div class="detail-visual">
+              <img
+                id="detail-img"
+                src="assets/barbell.png"
+                alt="Selected equipment" />
+            </div>
+            <div class="detail-text">
+              <div class="detail-heading-row">
+                <div>
+                  <p id="detail-difficulty" class="difficulty-pill">Beginner</p>
+                  <h3 id="detail-name" class="block-title">Select Equipment</h3>
+                </div>
+                <span id="detail-muscles" class="muscle-tag">Full Body</span>
+              </div>
+              <p id="detail-desc">
+                Click a card to view safe usage notes and primary training
+                benefits.
+              </p>
+
+              <div class="detail-list-grid">
+                <div>
+                  <h4>Beginner Exercises</h4>
+                  <ul id="detail-exercises" class="block-list"></ul>
+                </div>
+                <div>
+                  <h4>Posture Tips</h4>
+                  <ul id="detail-posture" class="block-list"></ul>
+                </div>
+                <div>
+                  <h4>Common Mistakes</h4>
+                  <ul id="detail-mistakes" class="block-list"></ul>
+                </div>
+                <div class="safety-box">
+                  <h4>
+                    <i class="fa-solid fa-triangle-exclamation"></i> Safety
+                  </h4>
+                  <ul id="detail-safety" class="block-list"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Page footer -->
+    <footer id="footer" class="footer">
+      <p>&copy; 2026 Gym Guide. Train smart, train consistently.</p>
+    </footer>
+
+    <!-- jQuery library used by script.js -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
